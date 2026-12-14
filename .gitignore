@@ -1,0 +1,16 @@
+# MATLAB and Simulink generated files
+*.asv
+*.slxc
+slprj/
+codegen/
+# Imported CAD files (see hardware/cad/manifest.csv)
+hardware/cad/*.STEP
+hardware/cad/*.step
+# Build and Python caches
+build/
+*.o
+*.exe
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
