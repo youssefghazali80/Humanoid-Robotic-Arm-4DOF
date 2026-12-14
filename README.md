@@ -9,7 +9,12 @@ A robotics engineering team project combining robot kinematics, task-space motio
   <img src="media/robot-assembly.jpg" alt="Assembled humanoid demonstrator" width="270">
 </p>
 
-[Watch a short clip of the original hardware demonstration](media/hardware-demo.mp4) · [Technical project notes](docs/project_report.md) · [Validation details](docs/validation.md)
+## Hardware demonstrations
+
+- [Full humanoid prototype performing the stirring motion (11 seconds, muted)](media/full-prototype-demo.mp4)
+- [Original hardware demonstration excerpt (12 seconds, muted)](media/hardware-demo.mp4)
+
+[Technical project notes](docs/project_report.md) · [Validation details](docs/validation.md)
 
 ## My contribution
 
@@ -49,7 +54,7 @@ The saved MATLAB data contains **113 samples** over three segments. Recomputing 
 | 3 — circular | 31 | 0.086 mm | 0.134 mm |
 | All | 113 | 0.048 mm | 0.134 mm |
 
-These are **model-to-saved-data differences**, not measured physical positioning errors. The hardware photos and muted demonstration clip document the original prototype; no new hardware performance experiment was conducted.
+These are **model-to-saved-data differences**, not measured physical positioning errors. The hardware photos and muted demonstration clips document the original prototype; no new hardware performance experiment was conducted.
 
 ## Getting started
 
@@ -107,7 +112,7 @@ The original SLX and model import data are included. Full visualization requires
 | [hardware/cad/](hardware/cad/) | CAD dependency manifest and import instructions |
 | [tools/](tools/) | Trajectory validation and CAD import utilities |
 | [tests/](tests/) | Independent numerical checks |
-| [media/](media/) | Original hardware photos, muted demo excerpt and numerical validation plot |
+| [media/](media/) | Original hardware photos, two muted demonstration clips and numerical validation plot |
 | [docs/](docs/) | Technical notes, validation status and attribution |
 
 ## Team and attribution
